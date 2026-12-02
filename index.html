@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solenne Residences · Terraced sea-view homes in Port d'Andratx, Mallorca</title>
+  <meta name="description" content="28 terraced residences above the sea in Port d'Andratx, Mallorca. Garden homes, terrace homes and sky penthouses, completing Q3 2027. Book a private viewing.">
+  <meta name="theme-color" content="#F4EDE3">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/story/1-sketch.jpg">
+  <link rel="stylesheet" href="styles.css?v=9">
+</head>
+<body>
+  <!-- Logo mark (sun over three stepped terraces). Bars use currentColor so it works on light and dark. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mark" viewBox="0 0 48 48">
+      <circle cx="24" cy="17" r="8" fill="#A9482A"/>
+      <rect x="6" y="28" width="36" height="3" rx="1.5" fill="currentColor"/>
+      <rect x="12" y="34" width="30" height="3" rx="1.5" fill="currentColor"/>
+      <rect x="18" y="40" width="24" height="3" rx="1.5" fill="currentColor"/>
+    </symbol>
+  </svg>
+
+  <a class="skip" href="#residences">Skip to residences</a>
+
+  <header class="nav" id="top">
+    <a class="brand" href="#top" aria-label="Solenne Residences, back to top">
+      <svg class="brand__mark" aria-hidden="true"><use href="#mark"/></svg>
+      <span class="brand__word">Solenne</span>
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav__links">
+        <li><a href="#residences">Residences</a></li>
+        <li><a href="#amenities">Living</a></li>
+        <li><a href="#location">Location</a></li>
+        <li><a href="#progress">Progress</a></li>
+      </ul>
+    </nav>
+    <a class="pill pill--nav magnetic" href="#enquire">Book a viewing</a>
+  </header>
+
+  <main>
+    <!-- ============ STORY (pinned, scroll-scrubbed film) ============ -->
+    <section class="story" id="story" aria-label="The story of Solenne, from first sketch to finished home">
+      <div class="story__stage">
+        <canvas class="story__canvas" aria-hidden="true"></canvas>
+        <div class="story__veil" aria-hidden="true"></div>
+        <div class="story__shade" aria-hidden="true"></div>
+
+        <div class="story__intro">
+          <p class="badge"><span class="badge__dot"></span>Phase I · 11 of 28 residences available</p>
+          <h1 class="display">From a single <i>line</i>,<br>a home above the sea</h1>
+          <p class="story__lede">Twenty-eight terraced residences stepping down the hillside of Port d'Andratx, Mallorca. Completing Q3&nbsp;2027.</p>
+          <div class="cta-row">
+            <a class="pill pill--dark magnetic" href="#enquire">Book a private viewing</a>
+            <a class="pill pill--ghost" href="#residences">See residences &amp; prices</a>
+          </div>
+          <p class="story__hint" aria-hidden="true"><span></span>Scroll to watch it rise</p>
+        </div>
+
+        <ol class="chapters">
+          <li class="chapter" data-chapter="0">
+            <p class="chapter__num">Chapter I</p>
+            <h2 class="chapter__title">The <i>sketch</i></h2>
+            <p class="chapter__body">It began with a few pencil lines that followed the hill down to the water, the way the old dry-stone terraces of Mallorca do.</p>
+          </li>
+          <li class="chapter" data-chapter="1">
+            <p class="chapter__num">Chapter II</p>
+            <h2 class="chapter__title">The <i>plan</i></h2>
+            <p class="chapter__body">Every terrace was set against the afternoon sun, so every home faces the sea and no one looks into a neighbour's garden.</p>
+          </li>
+          <li class="chapter" data-chapter="2">
+            <p class="chapter__num">Chapter III</p>
+            <h2 class="chapter__title">The <i>structure</i></h2>
+            <p class="chapter__body">Six floors of concrete stepped into the rock, with deep slabs that keep summer heat out and the views wide open.</p>
+          </li>
+          <li class="chapter" data-chapter="3">
+            <p class="chapter__num">Chapter IV</p>
+            <h2 class="chapter__title">The <i>skin</i></h2>
+            <p class="chapter__body">Lime render in the colour of local sandstone, shaded loggias and full-height glass that slides away completely.</p>
+          </li>
+          <li class="chapter" data-chapter="4">
+            <p class="chapter__num">Chapter V</p>
+            <h2 class="chapter__title">The <i>home</i></h2>
+            <p class="chapter__body">Olive trees and wild grasses on every terrace. The sketch, finished, and waiting for the people who will live in it.</p>
+          </li>
+        </ol>
+
+        <nav class="rail" aria-label="Story chapters">
+          <div class="rail__track" aria-hidden="true"><div class="rail__fill"></div></div>
+          <ul>
+            <li><button type="button" data-goto="0" aria-label="Chapter I: Sketch"><span class="rail__num">I</span><span class="rail__label">&nbsp;· Sketch</span></button></li>
+            <li><button type="button" data-goto="1" aria-label="Chapter II: Plan"><span class="rail__num">II</span><span class="rail__label">&nbsp;· Plan</span></button></li>
+            <li><button type="button" data-goto="2" aria-label="Chapter III: Structure"><span class="rail__num">III</span><span class="rail__label">&nbsp;· Structure</span></button></li>
+            <li><button type="button" data-goto="3" aria-label="Chapter IV: Skin"><span class="rail__num">IV</span><span class="rail__label">&nbsp;· Skin</span></button></li>
+            <li><button type="button" data-goto="4" aria-label="Chapter V: Home"><span class="rail__num">V</span><span class="rail__label">&nbsp;· Home</span></button></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Reduced-motion version of the story -->
+    <section class="story-static" aria-label="The story of Solenne, from first sketch to finished home">
+      <div class="story-static__head">
+        <p class="badge"><span class="badge__dot"></span>Phase I · 11 of 28 residences available</p>
+        <h1 class="display">From a single <i>line</i>,<br>a home above the sea</h1>
+        <p class="story__lede">Twenty-eight terraced residences stepping down the hillside of Port d'Andratx, Mallorca. Completing Q3&nbsp;2027.</p>
+        <div class="cta-row"><a class="pill pill--dark" href="#enquire">Book a private viewing</a><a class="pill pill--ghost" href="#residences">See residences &amp; prices</a></div>
+      </div>
+      <figure><img src="assets/story/1-sketch-sm.jpg" alt="Loose pencil sketch of a terraced building above the sea" loading="lazy"><figcaption><b>I · The sketch.</b> Pencil lines that follow the hill down to the water.</figcaption></figure>
+      <figure><img src="assets/story/2-plan-sm.jpg" alt="Detailed ink line drawing of the same building" loading="lazy"><figcaption><b>II · The plan.</b> Every terrace set against the afternoon sun.</figcaption></figure>
+      <figure><img src="assets/story/3-structure-sm.jpg" alt="Concrete frame of the building under construction with a crane" loading="lazy"><figcaption><b>III · The structure.</b> Six floors stepped into the rock.</figcaption></figure>
+      <figure><img src="assets/story/4-skin-sm.jpg" alt="The building with render and glass partly installed" loading="lazy"><figcaption><b>IV · The skin.</b> Sandstone-coloured lime render and full-height glass.</figcaption></figure>
+      <figure><img src="assets/story/5-home-sm.jpg" alt="The finished terraced building with gardens at golden hour" loading="lazy"><figcaption><b>V · The home.</b> Olive trees and wild grasses on every terrace.</figcaption></figure>
+    </section>
+
+    <!-- ============ STATEMENT ============ -->
+    <section class="statement" aria-labelledby="statement-title">
+      <p class="eyebrow">Solenne Residences</p>
+      <h2 class="statement__text" id="statement-title">
+        Built <i>into</i> <span class="inline-img"><img src="assets/story/3-structure-sm.jpg" alt=""></span> the hillside, not on top of it. Twenty-eight homes, each with its own <i>garden</i> <span class="inline-img"><img src="assets/img/pool.jpg" alt=""></span> in the sky and a view that ends at the <i>horizon</i> <span class="inline-img"><img src="assets/story/5-home-sm.jpg" alt=""></span>
+      </h2>
+      <dl class="facts">
+        <div><dt>Architect</dt><dd>Estudio Marés, Palma</dd></div>
+        <div><dt>Completion</dt><dd>Q3 2027</dd></div>
+        <div><dt>Energy rating</dt><dd>A, with solar and aerothermal heating</dd></div>
+        <div><dt>Tenure</dt><dd>Freehold, open to international buyers</dd></div>
+      </dl>
+    </section>
+
+    <!-- ============ RESIDENCES ============ -->
+    <section class="residences" id="residences" aria-labelledby="res-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Residences</p>
+          <h2 class="h2" id="res-title">Three ways to <i>live</i> by the water</h2>
+        </div>
+        <p class="section-head__aside">Every residence comes with a private garden or terrace, two parking spaces, a storage room and air-source underfloor heating and cooling.</p>
+      </div>
+      <ul class="cards">
+        <li class="card">
+          <div class="card__img"><img src="assets/img/interior-living.jpg" alt="Open living room with oak furniture and full-height glass onto a planted terrace" loading="lazy"></div>
+          <div class="card__top"><p class="card__num">01</p><p class="tag">4 available</p></div>
+          <h3>Garden Residence</h3>
+          <ul class="specs">
+            <li><span>Bedrooms</span><span>2–3</span></li>
+            <li><span>Interior</span><span>142–176 m²</span></li>
+            <li><span>Private garden</span><span>90 m²</span></li>
+          </ul>
+          <p class="card__price">From <b>€1,850,000</b></p>
+          <a class="card__cta" href="#enquire" data-residence="Garden Residence">Request floor plans <span aria-hidden="true">→</span></a>
+        </li>
+        <li class="card">
+          <div class="card__img"><img src="assets/img/interior-bedroom.jpg" alt="Bedroom with linen bedding opening onto a terrace of wild grasses and the sea" loading="lazy"></div>
+          <div class="card__top"><p class="card__num">02</p><p class="tag">5 available</p></div>
+          <h3>Terrace Residence</h3>
+          <ul class="specs">
+            <li><span>Bedrooms</span><span>3</span></li>
+            <li><span>Interior</span><span>188–214 m²</span></li>
+            <li><span>Wraparound terrace</span><span>65 m²</span></li>
+          </ul>
+          <p class="card__price">From <b>€2,450,000</b></p>
+          <a class="card__cta" href="#enquire" data-residence="Terrace Residence">Request floor plans <span aria-hidden="true">→</span></a>
+        </li>
+        <li class="card">
+          <div class="card__img"><img src="assets/img/penthouse.jpg" alt="Penthouse roof terrace with a stone plunge pool at sunset" loading="lazy"></div>
+          <div class="card__top"><p class="card__num">03</p><p class="tag tag--hot">2 left</p></div>
+          <h3>Sky Penthouse</h3>
+          <ul class="specs">
+            <li><span>Bedrooms</span><span>4</span></li>
+            <li><span>Interior</span><span>296 m²</span></li>
+            <li><span>Roof terrace &amp; pool</span><span>180 m²</span></li>
+          </ul>
+          <p class="card__price">From <b>€4,900,000</b></p>
+          <a class="card__cta" href="#enquire" data-residence="Sky Penthouse">Request floor plans <span aria-hidden="true">→</span></a>
+        </li>
+      </ul>
+      <p class="fineprint">Prices include parking and storage; taxes and notary fees not included. A 10% reservation secures your residence, with the balance paid in stages during construction.</p>
+    </section>
+
+    <!-- ============ AMENITIES ============ -->
+    <section class="amenities" id="amenities" aria-labelledby="am-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Living at Solenne</p>
+          <h2 class="h2" id="am-title">Everything <i>close</i>, nothing loud</h2>
+        </div>
+        <p class="section-head__aside">Shared spaces are few and generous, run by an on-site concierge so the gardens stay green and the pool stays still.</p>
+      </div>
+      <div class="am-grid">
+        <figure class="am am--tall"><div class="am__media"><img src="assets/img/pool.jpg" alt="Infinity pool on a stone deck overlooking the sea" loading="lazy"></div><figcaption><b>Infinity pool</b><span>25 m, heated April to November</span></figcaption></figure>
+        <figure class="am"><div class="am__media"><img src="assets/img/lobby.jpg" alt="Double-height stone lobby with an olive tree under a skylight" loading="lazy"></div><figcaption><b>Arrival lobby</b><span>Concierge, parcels, 24-hour access</span></figcaption></figure>
+        <figure class="am"><div class="am__media"><img src="assets/img/spa.jpg" alt="Quiet spa with warm stone walls and an indoor plunge pool" loading="lazy"></div><figcaption><b>Spa &amp; wellness</b><span>Plunge pool, sauna, treatment room</span></figcaption></figure>
+        <figure class="am am--wide"><div class="am__media"><img src="assets/story/5-home.jpg" alt="Planted terraces of the finished building at golden hour" loading="lazy"></div><figcaption><b>2,400 m² of gardens</b><span>Native planting, irrigated with recycled water</span></figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ============ LOCATION ============ -->
+    <section class="location" id="location" aria-labelledby="loc-title">
+      <div class="location__list">
+        <p class="eyebrow">Location</p>
+        <h2 class="h2" id="loc-title">Port d'Andratx, <i>Mallorca</i></h2>
+        <p class="location__intro">A fishing harbour turned the island's quietest marina, on the sheltered south-west coast where the sun sets over the sea all year.</p>
+        <ul class="rows" role="list">
+          <li><button type="button" class="row is-active" data-img="assets/img/aerial.jpg" data-alt="Aerial view of Solenne on the coastline above a turquoise cove"><span>Cala Llamp beach</span><span>6 min walk</span></button></li>
+          <li><button type="button" class="row" data-img="assets/img/pool.jpg" data-alt="The pool terrace looking over the marina"><span>Port d'Andratx marina</span><span>4 min drive</span></button></li>
+          <li><button type="button" class="row" data-img="assets/img/lobby.jpg" data-alt="Stone lobby of Solenne"><span>International schools</span><span>20 min drive</span></button></li>
+          <li><button type="button" class="row" data-img="assets/story/5-home.jpg" data-alt="Solenne at golden hour"><span>Palma &amp; airport</span><span>35 min drive</span></button></li>
+        </ul>
+      </div>
+      <div class="location__img"><img src="assets/img/aerial.jpg" alt="Aerial view of Solenne on the coastline above a turquoise cove" loading="lazy"></div>
+    </section>
+
+    <!-- ============ KEY FIGURES ============ -->
+    <section class="figures" aria-labelledby="fig-title">
+      <p class="eyebrow eyebrow--light">Key figures</p>
+      <h2 class="h2" id="fig-title">Numbers that describe a <i>place</i></h2>
+      <dl class="figures__grid">
+        <div><dt>Residences</dt><dd><span class="count" data-to="28">28</span></dd></div>
+        <div><dt>m² of private gardens &amp; terraces</dt><dd><span class="count" data-to="2400" data-format="comma">2,400</span></dd></div>
+        <div><dt>Metres above the sea</dt><dd><span class="count" data-to="48">48</span></dd></div>
+        <div><dt>Sunny days a year</dt><dd><span class="count" data-to="300">300</span>+</dd></div>
+      </dl>
+    </section>
+
+    <!-- ============ PROGRESS ============ -->
+    <section class="progress" id="progress" aria-labelledby="prog-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Construction progress</p>
+          <h2 class="h2" id="prog-title">On site, and on <i>schedule</i></h2>
+        </div>
+        <p class="section-head__aside">Updated monthly. Buyers get a private photo report and a site visit at every milestone.</p>
+      </div>
+      <ol class="timeline">
+        <li class="is-done"><span class="timeline__date">Mar 2025</span><b>Licence granted</b><span>Building permit from Andratx council</span></li>
+        <li class="is-done"><span class="timeline__date">Jan 2026</span><b>Structure complete</b><span>All six floors topped out</span></li>
+        <li class="is-now"><span class="timeline__date">Now</span><b>Façade &amp; glazing</b><span>Render and windows on floors 1–4</span></li>
+        <li><span class="timeline__date">Q2 2027</span><b>Gardens planted</b><span>Olive trees and terraces</span></li>
+        <li><span class="timeline__date">Q3 2027</span><b>Keys handed over</b><span>Phase I completion</span></li>
+      </ol>
+      <div class="timeline__bar" aria-hidden="true"><div class="timeline__fill"></div></div>
+    </section>
+
+    <!-- ============ ENQUIRE ============ -->
+    <section class="enquire" id="enquire" aria-labelledby="enq-title">
+      <div class="enquire__intro">
+        <p class="eyebrow">Private viewings</p>
+        <h2 class="display display--md" id="enq-title">Come and see the <i>view</i> for yourself</h2>
+        <p class="muted">Visit the show residence in Port d'Andratx, or book a video walkthrough from anywhere. You'll get floor plans, the price list and availability within one working day.</p>
+        <ul class="assurances">
+          <li>No obligation, no spam</li>
+          <li>Talk directly to the sales director</li>
+          <li>English, Spanish, German and French spoken</li>
+        </ul>
+        <div class="agent">
+          <img src="assets/img/lobby.jpg" alt="" class="agent__img">
+          <div><b>Sales gallery</b><span>Carrer de Sa Mola 12, Port d'Andratx · Mon–Sat, 10:00–18:00</span></div>
+        </div>
+      </div>
+
+      <form class="form" action="#" method="post" novalidate>
+        <fieldset class="chips">
+          <legend>I'm interested in</legend>
+          <label><input type="radio" name="type" value="Garden Residence" checked><span>Garden</span></label>
+          <label><input type="radio" name="type" value="Terrace Residence"><span>Terrace</span></label>
+          <label><input type="radio" name="type" value="Sky Penthouse"><span>Penthouse</span></label>
+          <label><input type="radio" name="type" value="Not sure yet"><span>Not sure yet</span></label>
+        </fieldset>
+        <fieldset class="chips">
+          <legend>How would you like to view?</legend>
+          <label><input type="radio" name="visit" value="In person" checked><span>In person</span></label>
+          <label><input type="radio" name="visit" value="Video call"><span>Video walkthrough</span></label>
+        </fieldset>
+        <div class="form__row">
+          <label class="field">Full name<input name="name" autocomplete="name" required></label>
+          <label class="field">Email<input name="email" type="email" autocomplete="email" required></label>
+        </div>
+        <label class="field">Phone <span class="opt">(optional, for a faster reply)</span><input name="phone" type="tel" autocomplete="tel"></label>
+        <button class="pill pill--dark pill--lg magnetic" type="submit">Book my viewing <span aria-hidden="true">→</span></button>
+        <p class="form__status" role="status" aria-live="polite"></p>
+        <p class="form__note">We'll use your details only to arrange your viewing.</p>
+      </form>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__hero">
+      <img class="footer__bg" src="assets/story/5-home.jpg" alt="" loading="lazy">
+      <div class="footer__overlay" aria-hidden="true"></div>
+      <div class="footer__cta">
+        <p class="badge badge--dark"><span class="badge__dot"></span>Phase I · 11 of 28 available</p>
+        <h2 class="footer__title">Eleven homes left in <i>Phase&nbsp;I</i></h2>
+        <p class="footer__lede">Private viewings at the show residence in Port d'Andratx, or a video walkthrough from anywhere.</p>
+        <div class="cta-row">
+          <a class="pill pill--light magnetic" href="#enquire">Book a private viewing</a>
+          <a class="pill pill--outline-light" href="#residences">Compare residences</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__grid">
+      <div class="footer__col footer__about">
+        <a class="brand brand--light" href="#top" aria-label="Solenne Residences, back to top">
+          <svg class="brand__mark" aria-hidden="true"><use href="#mark"/></svg>
+          <span class="brand__word">Solenne</span>
+        </a>
+        <p>Twenty-eight terraced residences above the sea in Port d'Andratx, Mallorca. Designed by Estudio Marés.</p>
+      </div>
+      <nav class="footer__col" aria-label="Residences">
+        <h3>Residences</h3>
+        <ul><li><a href="#residences">Garden Residence</a></li><li><a href="#residences">Terrace Residence</a></li><li><a href="#residences">Sky Penthouse</a></li><li><a href="#progress">Construction progress</a></li></ul>
+      </nav>
+      <div class="footer__col">
+        <h3>Sales gallery</h3>
+        <address>Carrer de Sa Mola 12<br>07157 Port d'Andratx<br>Mallorca, Spain</address>
+        <p class="footer__hours">Mon–Sat · 10:00–18:00</p>
+      </div>
+      <div class="footer__col footer__news">
+        <h3>Progress letters</h3>
+        <p>One email a month with site photos and new availability.</p>
+        <form class="news" action="#" novalidate>
+          <label class="sr-only" for="news-email">Email address</label>
+          <input id="news-email" type="email" name="email" placeholder="Your email" autocomplete="email" required>
+          <button type="submit" aria-label="Subscribe">→</button>
+        </form>
+        <p class="news__status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© 2026 Solenne Living S.L.</p>
+      <p class="footer__note">Concept project. Visuals created with Google Flow; not a real development.</p>
+      <a class="totop" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <!-- Mobile sticky CTA -->
+  <a class="sticky-cta" href="#enquire"><span>From €1.85M · 11 available</span><b>Book a viewing</b></a>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="main.js?v=9"></script>
+</body>
+</html>

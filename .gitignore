@@ -1,0 +1,4 @@
+.DS_Store
+# raw Flow clips (stitched into assets/film/film.mp4) and duplicate upload copies of assets/keys
+assets/film/clip*.mp4
+assets/upload/
